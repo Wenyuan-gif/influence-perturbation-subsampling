@@ -1,0 +1,45 @@
+# Local environments and private settings
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.env.*
+.Rhistory
+.RData
+.Renviron
+.Rproj.user/
+.ipynb_checkpoints/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Local refits, downloads and generated reports
+raw/
+raw_data/
+data_local/
+downloads/
+generated/
+results/
+results_*/
+*.npz
+*.npy
+*.parquet
+*.sqlite*
+*.db
+*.sas7bdat
+*.xlsx
+*.tsv
+*.gz
+*.csv
+*.zip
+
+# Published summary data and reference inputs
+!reference/*.csv
+!reference/simulations/*.zip
+!sensitivity/reference/*.csv
+!sensitivity/reference/*.zip
+!sensitivity/simulation/reference50.csv
+!extra/*.csv
+!extra/fixed/adaptive.csv
