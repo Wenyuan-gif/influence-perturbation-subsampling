@@ -1,0 +1,47 @@
+{
+  "n": 10000,
+  "pilot_n": 200,
+  "protected_cap": 0.5,
+  "seed": 2026102603,
+  "workers": 1,
+  "purpose": "formal",
+  "first": 0,
+  "layers": [
+    3
+  ],
+  "baselines": true,
+  "baseline_methods": [
+    "unisMUL",
+    "A",
+    "L"
+  ],
+  "repeat_optimal": false,
+  "dist": [
+    "gamma",
+    "beta",
+    "geom"
+  ],
+  "cases": [
+    4
+  ],
+  "r": [
+    1000,
+    2000,
+    3000,
+    4000,
+    5000
+  ],
+  "M": [
+    20,
+    50
+  ],
+  "m": [
+    200
+  ],
+  "reps": 1000,
+  "mode": "unconditional",
+  "fixed_data_rep": 2000001,
+  "fixed_pilot_rep": 2000001,
+  "stage": "p2_v3_mse_unconditional_case04",
+  "inference_scope": "see METHOD_FREEZE.md; heavy-tail binary coverage is empirical"
+}

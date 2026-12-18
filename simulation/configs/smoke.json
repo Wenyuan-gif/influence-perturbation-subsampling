@@ -1,0 +1,43 @@
+{
+  "n": 1000,
+  "pilot_n": 100,
+  "protected_cap": 0.5,
+  "seed": 2026102603,
+  "workers": 1,
+  "purpose": "smoke",
+  "first": 0,
+  "layers": [
+    3
+  ],
+  "baselines": true,
+  "baseline_methods": [
+    "unisMUL",
+    "A",
+    "L"
+  ],
+  "repeat_optimal": false,
+  "dist": [
+    "gamma",
+    "beta",
+    "geom"
+  ],
+  "cases": [
+    1,
+    5
+  ],
+  "r": [
+    100
+  ],
+  "M": [
+    5
+  ],
+  "m": [
+    50
+  ],
+  "reps": 2,
+  "mode": "conditional",
+  "fixed_data_rep": 2000001,
+  "fixed_pilot_rep": 2000001,
+  "stage": "p2_v3_smoke",
+  "inference_scope": "see METHOD_FREEZE.md; heavy-tail binary coverage is empirical"
+}
