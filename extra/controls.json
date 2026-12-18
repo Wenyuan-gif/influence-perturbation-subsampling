@@ -1,0 +1,74 @@
+[
+  {
+    "case": 1,
+    "r": 1000,
+    "control": "passed",
+    "pilot_bitwise": true
+  },
+  {
+    "case": 3,
+    "r": 1000,
+    "control": "passed",
+    "pilot_bitwise": true
+  },
+  {
+    "case": 5,
+    "r": 1000,
+    "control": "passed",
+    "pilot_bitwise": true
+  },
+  {
+    "case": 7,
+    "r": 1000,
+    "control": "passed",
+    "pilot_bitwise": true
+  },
+  {
+    "case": 9,
+    "r": 1000,
+    "control": "passed",
+    "pilot_bitwise": true
+  },
+  {
+    "case": 11,
+    "r": 1000,
+    "control": "passed",
+    "pilot_bitwise": true
+  },
+  {
+    "case": 1,
+    "r": 3000,
+    "control": "passed",
+    "pilot_bitwise": true
+  },
+  {
+    "case": 3,
+    "r": 3000,
+    "control": "passed",
+    "pilot_bitwise": true
+  },
+  {
+    "case": 5,
+    "r": 3000,
+    "control": "passed",
+    "pilot_bitwise": true
+  },
+  {
+    "case": 7,
+    "r": 3000,
+    "control": "passed",
+    "pilot_bitwise": true
+  },
+  {
+    "case": 9,
+    "r": 3000,
+    "control": "passed",
+    "pilot_bitwise": true
+  },
+  {
+    "case": 11,
+    "r": 3000,
+    "control": "passed",
+    "pilot_bitwise": true
+  }
+]

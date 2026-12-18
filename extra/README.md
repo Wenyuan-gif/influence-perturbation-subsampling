@@ -1,0 +1,16 @@
+# Additional analyses for Tables S6 and S7
+
+Run commands at the archive root. The normal quick route (python reproduce.py) computes both tables from saved replicate statistics. It does not run new fits. The tables report exploratory comparisons conditional on the simulation datasets.
+
+## S6
+
+The original results are in paired.csv, metadata.json and controls.json. The adaptive rows in fixed/adaptive.csv are the first 200 repetitions in index order of the original conditional simulations (method new, M 20, m 200, gamma, r 1000 and 3000, cases 1, 3, 5, 7, 9 and 11). After running the main simulations they can also be computed individually with study.fit_arm(c,r,k,'Adaptive') from the fixed directory. All methods use the same T aggregation rule. Every comparison uses the same fixed data and pilot per design. Among 12,000 arm records, 2,400 are adaptive and 400 fixed arms exactly duplicate the adaptive design. The other 9,200 arms were refitted. A common stream identifier does not guarantee identical gamma draws across different sample compositions.
+
+For the optional full fixed-arm refits on Windows x64 use a copy of the archive with the pinned Python environment (no interpreter is shipped in this submission archive). Run python extra/fixed/run.py from that copy. It replays the adaptive controls, checkpoints under extra/fixed/results and writes extra/fixed/S6_results.zip. This may take many hours. The Windows launcher instructions inside fixed/README.txt describe the original local run only. On other platforms the simulation functions in study.py can be used without the Windows lock, subject to reproducibility of the numerical environment. Input fingerprints and reference checks guard against incompatible data. For independent table generation after a rerun, place the new paired.csv in extra of the copy and run python extra/tables.py directly. The table code checks the balanced design and is for complete paired output only.
+
+## S7
+
+Run python extra/pilot.py to regenerate generated/pilot_draws.csv, containing 30,000 design evaluations. For each of the 12 fixed conditional datasets we use separate pilot RNG streams (seed 2026102603 and keys case, 2000001, 1217, pilot size, repetition index 0 to 99). Each of 6,000 pilot fits is used for all five budgets. No perturbed fits are used. The ideal score is the squared norm of the influence vector at the full fit with its unpenalized Hessian. We evaluate the pilot design using these ideal scores, comparing it with the optimal design obtained from them under the same half-budget bound. Under the specified gamma weights this ratio equals the ratio of linearized conditional variance traces. The calculation includes neither the pilot cost nor finite-sample MSE. The archived file is extra/pilot_draws.csv. To use a fresh file for the table replace that file in the working copy and run python extra/tables.py.
+
+Generated table_S6.csv gives the comparisons, including the paired differences and pointwise Monte Carlo intervals. Table_S7.csv (lowercase table prefix) gives the median over pilots in every design. The corresponding rows_S6.tex and rows_S7.tex are the numeric rows printed in the Supplement. Run verification on an unmodified archive only.
+
